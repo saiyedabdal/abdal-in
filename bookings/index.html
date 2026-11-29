@@ -44,6 +44,10 @@
   .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
   .chip{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;color:#cfcfcb}
   .note{font-size:13px;color:var(--muted);margin-top:14px}
+  .agenda{margin-top:16px;border:1px solid #F7D842;border-radius:12px;padding:14px 16px;background:var(--bg)}
+  .agenda b{display:block;font-size:14px;margin-bottom:6px;color:var(--ink)}
+  .agenda p{font-size:13px;color:#cfcfcb;line-height:1.55}
+  .agenda ol{font-size:13px;color:#cfcfcb;line-height:1.6;margin:8px 0 0 18px}
   .cal{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-height:660px}
   .cal > div{width:100%;min-height:660px;overflow:auto}
   .hidden{display:none}
@@ -75,7 +79,16 @@
       <span class="chip">Microsoft Teams</span>
       <span class="chip" id="hoursChip">Mon–Fri · 12–8 PM IST</span>
     </div>
-    <p class="note">Every booking is a request. You'll get the Teams link once it's confirmed.</p>
+    <div class="agenda" role="note">
+      <b>Please share your agenda well in advance</b>
+      <p>Book at least a day ahead, and put your agenda in the notes box when you book so I can come prepared. Requests without one may be declined.</p>
+      <ol>
+        <li>Context: who you are and why we're meeting</li>
+        <li>What you need from me: a decision, feedback or an intro</li>
+        <li>Anything to read first: links or docs</li>
+      </ol>
+    </div>
+    <p class="note">Every booking is a request. You'll get the Teams link once it's confirmed. Open slots follow my live calendar, so prayer and personal time are already blocked out.</p>
   </section>
 
   <section class="cal">
